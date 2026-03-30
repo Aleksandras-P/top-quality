@@ -1,0 +1,36 @@
+header {
+  background: linear-gradient(
+    135deg,
+    rgb(79, 70, 229) 0%,
+    rgb(124, 58, 237) 100%
+  );
+  padding: 56px 48px;
+  border-radius: 16px;
+  margin: 40px 0;
+  color: white;
+}
+
+.headerContainer {
+  width: 40%;
+}
+
+.headerGreeting {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+
+header h1 {
+  font-weight: 800;
+  font-size: 44px;
+  margin: 15px 0;
+}
+
+.headerDescription {
+  font-size: 16px;
+  opacity: 0.85;
+  max-width: 420px;
+  line-height: 1.6;
+}

@@ -1,0 +1,21 @@
+.navigation {
+  padding: 20px;
+  background-color: #feffff;
+  box-shadow: rgba(128, 128, 128, 0.355) 0px 0px 2px 2px;
+}
+
+.logo {
+  display: flex;
+  gap: 5px;
+  height: 100%;
+  align-items: center;
+  text-decoration: none;
+}
+
+.navigation a {
+  color: #4f46e5;
+  text-decoration: none;
+}
+.navigation img {
+  width: 8%;
+}
